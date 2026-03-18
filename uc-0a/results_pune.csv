@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,Description explicitly states: pothole.,
+PM-202402,Pothole,Urgent,"Description explicitly states: pothole, child, school.",
+PM-202406,Flooding,Standard,Description explicitly states: flooded.,
+PM-202408,Other,Standard,"Description explicitly states: flooded, drain blocked.",NEEDS_REVIEW
+PM-202410,Streetlight,Standard,Description explicitly states: streetlight.,
+PM-202411,Streetlight,Urgent,"Description explicitly states: streetlight, hazard.",
+PM-202413,Waste,Standard,Description explicitly states: waste.,
+PM-202418,Noise,Standard,Description explicitly states: music.,
+PM-202419,Road Damage,Standard,Description explicitly states: road/footpath damage.,
+PM-202420,Other,Urgent,"Description explicitly states: ambiguous description, injury.",NEEDS_REVIEW
+PM-202427,Flooding,Standard,Description explicitly states: flooded.,
+PM-202428,Other,Standard,Description explicitly states: ambiguous description.,NEEDS_REVIEW
+PM-202430,Other,Standard,"Description explicitly states: heritage, lights out.",NEEDS_REVIEW
+PM-202433,Waste,Standard,Description explicitly states: waste.,
+PM-202446,Road Damage,Urgent,"Description explicitly states: road/footpath damage, fell.",
